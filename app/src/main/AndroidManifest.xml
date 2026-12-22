@@ -32,7 +32,7 @@
         android:allowBackup="true"
         android:icon="@drawable/ic_assistant"
         android:roundIcon="@drawable/ic_assistant"
-        android:label="KagazAI"
+        android:label="Hello"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
@@ -52,7 +52,7 @@
         <service
             android:name=".NotificationReaderService"
             android:exported="true"
-            android:label="KagazAI मैसेज रीडर"
+            android:label="Hello मैसेज रीडर"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />
@@ -62,7 +62,7 @@
         <service
             android:name=".AssistantAccessibilityService"
             android:exported="true"
-            android:label="KagazAI कंट्रोलर"
+            android:label="Hello कंट्रोलर"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService" />
