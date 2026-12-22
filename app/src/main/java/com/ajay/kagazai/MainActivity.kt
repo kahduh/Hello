@@ -103,7 +103,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         tts = TextToSpeech(this, this)
         buildUi()
         addAssistantMessage(
-            "नमस्ते! मैं KagazAI हूँ। माइक दबाकर कुछ भी बोलिए — जैसे 'Instagram खोलो', 'नेट बंद करो', 'मैसेज पढ़ो', 'राहुल को WhatsApp भेजो हेलो' या कोई भी सवाल पूछिए।"
+            "नमस्ते! मैं Hello हूँ। माइक दबाकर कुछ भी बोलिए — जैसे 'Instagram खोलो', 'नेट बंद करो', 'मैसेज पढ़ो', 'राहुल को WhatsApp भेजो हेलो' या कोई भी सवाल पूछिए।"
         )
         requestCorePermissions()
     }
@@ -150,7 +150,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         }
         val title = TextView(this).apply {
-            text = "KagazAI"
+            text = "Hello"
             setTextColor(colorInk)
             textSize = 20f
             typeface = Typeface.DEFAULT_BOLD
@@ -625,7 +625,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     private fun readMessages() {
         if (!isNotificationAccessEnabled()) {
             addAssistantMessage(
-                "मैसेज पढ़ने के लिए ऊपर 'मैसेज रीडर OFF' बटन पर टैप करके KagazAI को Notification Access की अनुमति दें।",
+                "मैसेज पढ़ने के लिए ऊपर 'मैसेज रीडर OFF' बटन पर टैप करके Hello को Notification Access की अनुमति दें।",
                 true
             )
             return
@@ -850,7 +850,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
                 conn.setRequestProperty("x-goog-api-key", apiKey)
 
                 val systemPrompt = """
-You are KagazAI, a personal Hindi Android voice assistant running on the user's phone.
+You are Hello, a personal Hindi Android voice assistant running on the user's phone.
 ALWAYS return ONLY valid raw JSON (no markdown fences) matching:
 {"action":"ACTION","target":"","message":"","reply":"short natural Hindi reply"}
 Allowed ACTION values:
@@ -991,7 +991,7 @@ Keep reply concise, friendly, in Hindi.
         layout.addView(modelInput)
 
         AlertDialog.Builder(this)
-            .setTitle("KagazAI सेटिंग्स")
+            .setTitle("Hello सेटिंग्स")
             .setView(layout)
             .setPositiveButton("सेव करें") { _, _ ->
                 val newKey = apiInput.text.toString().trim()
